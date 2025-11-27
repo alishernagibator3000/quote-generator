@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quote Generator</title>
+  <link rel="icon" href="img/quote-generator.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <main class="card">
+      <div class="quote-content" aria-live="polite" aria-atomic="true">
+        <p class="quote-text" id="quote-text">Loading...</p>
+        <p class="quote-author" id="quote-author"></p>
+      </div>
+      
+      <button class="btn" id="btn" type="button">Generate Quote</button>
+      <p class="error" id="error" role="alert"></p>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
